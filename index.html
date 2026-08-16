@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>SoundShelf</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="sigmo.jpg" type="image/jpeg">
+  </head>
+
+  <body>
+    <div id="header">
+      <div id="brand">
+        <img src="sigmo.jpg" alt="SoundShelf icon">
+        <h1>SoundShelf</h1>
+      </div>
+
+      <p>Your personal music collection.</p>
+    </div>
+
+    <div id="collection">
+      <h2>Collection</h2>
+      <ul id="song-list"></ul>
+    </div>
+
+    <div id="add-song">
+      <h2>Add a Song</h2>
+
+      <form>
+        <label for="song-title">Song Title:</label>
+        <input type="text" id="song-title">
+        <br>
+        <label for="song-artist">Artist:</label>
+        <input type="text" id="song-artist">
+        <br>
+        <label for="song-genre">Genre:</label>
+        <input type="text" id="song-genre">
+        <br>
+        <label for="song-availability">Availability:</label>
+        <input type="text" id="song-availability">
+        <br>
+        <button type="button" onclick="addSong()">Add Song</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

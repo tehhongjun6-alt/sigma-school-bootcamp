@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Jun Ledger Balance System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="ledger.png" type="image/png">
+</head>
+
+<body>
+  <div class="container">
+    <img class="header-image" src="ledger.png" alt="Ledger Balance System">
+
+    <div class="content-layout">
+      <div class="ledger-section">
+        <h1>Ledger Balance System</h1>
+        <p id="greeting"></p>
+
+        <div class="form">
+          <label for="salary">Salary:</label>
+          <input type="number" id="salary" placeholder="0">
+
+          <label for="food">Food:</label>
+          <input type="number" id="food" placeholder="0">
+
+          <label for="rent">Rent:</label>
+          <input type="number" id="rent" placeholder="0">
+
+          <label for="others">Others:</label>
+          <input type="number" id="others" placeholder="0">
+
+          <label for="saving">Saving Goal:</label>
+          <input type="number" id="saving" placeholder="0">
+        </div>
+
+        <button type="button" id="calculate">Calculate Balance</button>
+        <p id="result" class="result"></p>
+      </div>
+
+      <div class="currency-transfer">
+        <h2>Currency Converter</h2>
+
+        <label for="currency-amount">Amount (MYR):</label>
+        <input type="number" id="currency-amount" placeholder="Enter amount">
+
+        <label for="to-currency">To:</label>
+        <select id="to-currency">
+          <option value="sgd">Singapore Dollar (SGD)</option>
+          <option value="usd">US Dollar (USD)</option>
+          <option value="gbp">Great British Pound (GBP)</option>
+          <option value="cny">China Yuan (CNY)</option>
+        </select>
+
+        <button type="button" id="transfer-currency">Transfer Currency</button>
+        <p id="currency-result"></p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

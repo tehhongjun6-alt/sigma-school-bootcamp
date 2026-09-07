@@ -1,16 +1,34 @@
-# React + Vite
+# HoopVault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HoopVault is a responsive NBA player collection dashboard built with React. Users can browse a collection of NBA players, filter them by team, and see the number of currently visible players.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display NBA players using reusable React components
+- Pass player information using props
+- Store the player collection as an array of objects using `useState`
+- Render player cards using `map()`
+- Filter players by team
+- Display the total number of visible players
+- Show each player's image, name, team, position, and rating
+- Responsive layout for desktop and mobile screens
 
-## React Compiler
+## Screenshot
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![HoopVault Preview](preview.png)
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
+- Git and GitHub
+
+## Run the Project Locally
+
+```bash
+npm install
+npm run dev
+```

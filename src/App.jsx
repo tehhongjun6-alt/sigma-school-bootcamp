@@ -5,8 +5,6 @@ import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import ErrorPage from "./pages/ErrorPage";
 import { AuthContext } from "./AuthContext";
-
-
 import { useLocalStorage } from "usehooks-ts";
 
 export default function App() {

@@ -19,6 +19,11 @@ export default function Login() {
             alert("Invalid username or password");
         }
     }
+   /* if (username === "1") {
+    authContext.setRole("admin");  
+} else {
+    authContext.setRole("guest"); 
+}*/
     return (
         <main className="login-page">
             <Container className="login-card">

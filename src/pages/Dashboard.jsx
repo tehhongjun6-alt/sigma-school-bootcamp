@@ -17,7 +17,6 @@ export default function Dashboard() {
                     <img src="/logo.jpg" alt="DeviceNest Logo" style={{ maxWidth: "40px" }} />
                     <strong>DeviceNest</strong>
                 </div>
-
                 <p className="subtitle">Check the connection status of your devices.</p>
                 <div className="d-flex gap-2 mb-4">
                     <Button
@@ -30,7 +29,6 @@ export default function Dashboard() {
                     >
                         All
                     </Button>
-
                     <Button
                         className={
                             selectedStatus === "Online"
@@ -41,7 +39,6 @@ export default function Dashboard() {
                     >
                         Online
                     </Button>
-
                     <Button
                         className={
                             selectedStatus === "Offline"

@@ -10,20 +10,21 @@ export default function Login() {
     const authContext = useContext(AuthContext);
 
     function login() {
-        const isCorrectUsername = username === "1";
-        const isCorrectPassword = password === "1";
-        if (isCorrectUsername && isCorrectPassword) {
+        const isAdmin =
+            username === "1" && password === "1";
+        const isGuest =
+            username === "2" && password === "1";
+        if (isAdmin || isGuest) {
             authContext.setToken("1234");
+            authContext.setRole(isAdmin ? "admin" : "guest");
             navigate("/dashboard");
         } else {
             alert("Invalid username or password");
         }
     }
-   /* if (username === "1") {
-    authContext.setRole("admin");  
-} else {
-    authContext.setRole("guest"); 
-}*/
+
+
+
     return (
         <main className="login-page">
             <Container className="login-card">

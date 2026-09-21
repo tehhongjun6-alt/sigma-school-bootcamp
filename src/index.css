@@ -145,7 +145,6 @@ h1 {
 }
 
 
-
 .login-form input:focus {
   outline: 2px solid rgba(99, 102, 241, 0.2);
   border-color: #6366f1;
@@ -261,9 +260,7 @@ button:hover,
   font-size: 0.95rem;
 }
 
-/* ===== 仪表盘美化（全部使用课程学过的特性） ===== */
 
-/* 筛选按钮：胶囊形 + 选中态高亮 */
 .dashboard-page .filter-btn {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -287,7 +284,7 @@ button:hover,
   box-shadow: 0 8px 24px rgba(109, 40, 217, 0.45);
 }
 
-/* 设备卡片：渐变细边框 + hover 悬浮效果 */
+
 .device-card {
   height: 100%;
   padding: 2px;
@@ -313,7 +310,7 @@ button:hover,
   transform: translateY(-6px);
 }
 
-/* 状态徽章：胶囊样式，在线绿 / 离线红 */
+
 .status-badge {
   display: inline-block;
   padding: 5px 14px;
@@ -335,7 +332,7 @@ button:hover,
   border: 1px solid rgba(239, 68, 68, 0.35);
 }
 
-/* 标题与副标题排版 */
+
 .dashboard-page h1 {
   font-size: 2.6rem;
   font-weight: 800;
@@ -347,7 +344,6 @@ button:hover,
   margin-bottom: 28px;
 }
 
-/* 空状态 */
 .empty-state {
   color: #c7c0ea;
   font-size: 1.05rem;
@@ -378,7 +374,7 @@ button:hover,
   color: #ffffff;
 }
 
-/* ===== ErrorPage：与登录/仪表盘同款背景 ===== */
+
 .error-page {
   min-height: 100vh;
   display: grid;

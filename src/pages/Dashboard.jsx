@@ -1,8 +1,10 @@
 import { Button, Card, Col, Container, Row } from "react-bootstrap";
 import devices from "../data/device.json";
-import { useState } from "react";
+import { useContext, useState } from "react";
+import { AuthContext } from "../AuthContext";
 
 export default function Dashboard() {
+    const { role } = useContext(AuthContext);
     const [selectedStatus, setSelectedStatus] = useState("All");
     const filteredDevices = devices.filter((device) => {
         if (selectedStatus === "All") {
@@ -29,16 +31,18 @@ export default function Dashboard() {
                     >
                         All
                     </Button>
-                    <Button
-                        className={
-                            selectedStatus === "Online"
-                                ? "filter-btn filter-btn-active"
-                                : "filter-btn"
-                        }
-                        onClick={() => setSelectedStatus("Online")}
-                    >
-                        Online
-                    </Button>
+                    {role === "admin" && (
+                        <Button
+                            className={
+                                selectedStatus === "Online"
+                                    ? "filter-btn filter-btn-active"
+                                    : "filter-btn"
+                            }
+                            onClick={() => setSelectedStatus("Online")}
+                        >
+                            Online
+                        </Button>
+                    )}
                     <Button
                         className={
                             selectedStatus === "Offline"

@@ -9,9 +9,10 @@ import { useLocalStorage } from "usehooks-ts";
 
 export default function App() {
   const [token, setToken] = useLocalStorage("token", null);
+  const [role, setRole] = useLocalStorage("role", null);
 
   return (
-    <AuthContext.Provider value={{ token, setToken }}>
+    <AuthContext.Provider value={{ token, setToken, role, setRole }}>
       <BrowserRouter>
         <Routes>
           <Route index element={<Login />} />

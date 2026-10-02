@@ -2,15 +2,14 @@ import { useEffect, useState } from "react";
 import "./App.css";
 
 const API = {
-  recipes: "http://localhost:3000/recipes",
-  createRecipe: "http://localhost:3000/recipes",
+  recipes: "https://kitchenbas-api-production.up.railway.app/recipes",
+  createRecipe: "https://kitchenbas-api-production.up.railway.app/recipes",
 
-  users: "http://localhost:3000/users",
-  createUser: "http://localhost:3000/users",
+  users: "https://kitchenbas-api-production.up.railway.app/users",
+  createUser: "https://kitchenbas-api-production.up.railway.app/users",
 
-  categories: "http://localhost:3000/categories",
+  categories: "https://kitchenbas-api-production.up.railway.app/categories",
 };
-
 function Categories() {
   const [categories, setCategories] = useState([]);
 

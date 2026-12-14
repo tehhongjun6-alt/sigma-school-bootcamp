@@ -1,0 +1,91 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+hr {
+  width: 90%;
+}
+
+#profile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 90%;
+  padding: 15px;
+  background-color: rgb(228, 231, 220);
+  border-radius: 30px;
+}
+
+#profileText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+}
+
+img {
+  border-radius: 50%;
+  margin-left: 50px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #6B4EFF;
+}
+
+h2 {
+  font-size: 28px;
+  color: #6B4EFF;
+}
+
+p {
+  width: 350px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+h3 {
+  width: 350px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+ul {
+  width: 1000px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+#skills {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 90%;
+  padding: 15px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+button {
+  background-color: #1c1a57;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-right: 50px;
+}
+
+a {
+  color: #c04848;
+  text-decoration: none;
+}

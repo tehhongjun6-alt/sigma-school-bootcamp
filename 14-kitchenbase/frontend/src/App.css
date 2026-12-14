@@ -1,0 +1,650 @@
+/* =========================
+   Basic page settings
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #f8f1e7;
+    --cream-dark: #eee1d1;
+    --white: #fffdf9;
+    --terracotta: #b64a32;
+    --terracotta-dark: #8f3525;
+    --peach: #f1c2ae;
+    --coffee: #30251f;
+    --brown: #66554b;
+    --border: #dfd1c3;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--coffee);
+    background-color: var(--cream);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+main {
+    width: min(1400px, calc(100% - 48px));
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 32px 0 70px;
+}
+
+/* =========================
+   ChefLumi header
+========================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    min-height: 310px;
+    padding: 50px 70px;
+
+    color: var(--white);
+    background-color: var(--coffee);
+
+    border-radius: 30px;
+    box-shadow: 0 18px 45px rgba(48, 37, 31, 0.2);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background decoration */
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -70px;
+
+    width: 320px;
+    height: 320px;
+
+    background-color: var(--terracotta);
+    border-radius: 50%;
+    opacity: 0.65;
+}
+
+.logo {
+    width: 165px;
+    height: 165px;
+
+    object-fit: cover;
+
+    background-color: var(--white);
+    border: 7px solid var(--peach);
+    border-radius: 50%;
+
+    position: relative;
+    z-index: 1;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.logo:hover {
+    transform: rotate(-4deg) scale(1.04);
+    box-shadow: 0 17px 38px rgba(0, 0, 0, 0.32);
+}
+
+.hero h1 {
+    margin: 0 0 10px;
+
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 0.95;
+    letter-spacing: -3px;
+
+    position: relative;
+    z-index: 1;
+}
+
+.hero p {
+    margin: 0;
+    color: var(--peach);
+    font-size: 20px;
+    letter-spacing: 0.5px;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================
+   Categories
+========================= */
+
+.categories-section {
+    padding: 48px 0 30px;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Category pill */
+
+.category-item {
+    padding: 13px 24px;
+
+    color: var(--terracotta-dark);
+    background-color: #fce8df;
+
+    border: 1px solid var(--peach);
+    border-radius: 999px;
+
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+
+    box-shadow: 0 5px 12px rgba(143, 53, 37, 0.1);
+
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.category-item:hover {
+    color: var(--white);
+    background-color: var(--terracotta);
+    border-color: var(--terracotta);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 20px rgba(143, 53, 37, 0.25);
+}
+
+.category-item:active {
+    transform: translateY(-1px) scale(0.97);
+}
+
+/* =========================
+   Recipes section
+========================= */
+
+.recipes-section {
+    padding: 60px 0 80px;
+}
+
+.recipes-section>h2 {
+    margin: 0 0 30px;
+
+    color: var(--coffee);
+    font-size: clamp(36px, 5vw, 56px);
+    letter-spacing: -2px;
+}
+
+/* Decorative line beside title */
+
+.recipes-section>h2::after {
+    content: "";
+    width: 90px;
+    height: 5px;
+
+    background-color: var(--terracotta);
+    border-radius: 999px;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 24px;
+}
+
+.recipe-card {
+    min-width: 0;
+    padding: 34px 30px;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    position: relative;
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(74, 55, 44, 0.09);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* Coloured top line */
+
+.recipe-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 8px;
+
+    background-color: var(--terracotta);
+}
+
+.recipe-card:hover {
+    transform: translateY(-9px);
+    border-color: var(--peach);
+
+    box-shadow: 0 18px 35px rgba(74, 55, 44, 0.17);
+}
+
+.recipe-card h3 {
+    margin: 8px 0 13px;
+
+    color: var(--terracotta);
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+.recipe-card h4 {
+    margin: 25px 0 8px;
+
+    color: var(--coffee);
+    font-size: 18px;
+}
+
+.recipe-card p {
+    margin: 0;
+    color: var(--brown);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.recipe-information {
+    padding-bottom: 18px;
+
+    color: #8a7467 !important;
+    font-size: 14px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+/* =========================
+   Pagination
+========================= */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+.pagination button {
+    width: 46px;
+    height: 46px;
+    padding: 0;
+
+    color: var(--coffee);
+    background-color: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 12px rgba(74, 55, 44, 0.1);
+
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.pagination button:hover {
+    color: var(--white);
+    background-color: var(--terracotta);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 9px 18px rgba(143, 53, 37, 0.25);
+}
+
+.pagination .active-page {
+    color: var(--white);
+    background-color: var(--coffee);
+    border-color: var(--coffee);
+}
+
+/* =========================
+   Kitchen Control
+========================= */
+
+.control-section {
+    padding: 55px;
+
+    background-color: var(--cream-dark);
+    border-radius: 30px;
+}
+
+.control-title {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin: 0 0 30px;
+
+    font-size: clamp(34px, 5vw, 52px);
+    letter-spacing: -2px;
+}
+
+.control-title::before {
+    content: "";
+
+    width: 7px;
+    height: 48px;
+
+    background-color: var(--terracotta);
+    border-radius: 999px;
+}
+
+/*
+  Add Recipe occupies the entire first row.
+  User forms appear underneath.
+*/
+
+.control-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.add-recipe-card,
+.add-user-card,
+.user-list-card {
+    padding: 30px;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 22px rgba(74, 55, 44, 0.08);
+}
+
+.add-recipe-card {
+    border-left: 7px solid var(--terracotta);
+}
+
+.add-recipe-card h2,
+.add-user-card h2,
+.user-list-card h2 {
+    margin: 0 0 22px;
+
+    color: var(--coffee);
+    font-size: 28px;
+}
+
+.recipe-form,
+.user-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.recipe-form-top {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 15px;
+}
+
+/* Inputs */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 15px 17px;
+
+    color: var(--coffee);
+    background-color: #fffefa;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    background-color: white;
+    border-color: var(--terracotta);
+
+    box-shadow: 0 0 0 4px rgba(182, 74, 50, 0.13);
+}
+
+textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+/* Form buttons */
+
+form button {
+    align-self: flex-start;
+
+    padding: 13px 25px;
+
+    color: var(--white);
+    background-color: var(--terracotta);
+
+    border: none;
+    border-radius: 999px;
+
+    font-weight: bold;
+
+    box-shadow: 0 7px 16px rgba(143, 53, 37, 0.2);
+
+    transition:
+        background-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+form button:hover {
+    background-color: var(--terracotta-dark);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 11px 20px rgba(143, 53, 37, 0.3);
+}
+
+form button:active {
+    transform: translateY(0) scale(0.97);
+}
+
+/* =========================
+   Add User and User List
+========================= */
+
+.user-column {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: start;
+    gap: 24px;
+}
+
+.add-user-card {
+    border-top: 7px solid var(--peach);
+}
+
+.user-list-card {
+    border-top: 7px solid var(--coffee);
+}
+
+.user-list {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.user-item {
+    padding: 14px 5px;
+    border-bottom: 1px solid var(--border);
+}
+
+.user-item:last-child {
+    border-bottom: none;
+}
+
+.user-item strong {
+    color: var(--coffee);
+    font-size: 17px;
+}
+
+.user-item p {
+    margin: 6px 0 0;
+    color: var(--brown);
+}
+
+/* Scrollbar */
+
+.user-list::-webkit-scrollbar {
+    width: 7px;
+}
+
+.user-list::-webkit-scrollbar-track {
+    background-color: var(--cream);
+    border-radius: 999px;
+}
+
+.user-list::-webkit-scrollbar-thumb {
+    background-color: var(--terracotta);
+    border-radius: 999px;
+}
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 950px) {
+    main {
+        width: min(100% - 30px, 1400px);
+    }
+
+    .hero {
+        padding: 40px;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .recipe-form-top {
+        grid-template-columns: 1fr;
+    }
+
+    .user-column {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 650px) {
+    main {
+        width: min(100% - 24px, 1400px);
+        padding-top: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+
+        min-height: 390px;
+        padding: 40px 25px;
+
+        text-align: center;
+        border-radius: 0 0 28px 28px;
+    }
+
+    .logo {
+        width: 135px;
+        height: 135px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+        letter-spacing: -2px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .category-list {
+        justify-content: center;
+    }
+
+    .recipes-section>h2 {
+        justify-content: center;
+    }
+
+    .recipes-section>h2::after {
+        display: none;
+    }
+
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .control-section {
+        padding: 25px 16px;
+        border-radius: 22px;
+    }
+
+    .control-title {
+        font-size: 35px;
+    }
+
+    .add-recipe-card,
+    .add-user-card,
+    .user-list-card {
+        padding: 22px;
+    }
+
+    form button {
+        width: 100%;
+    }
+}

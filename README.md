@@ -29,12 +29,15 @@ The capstone project is in its own repository: **[sigma-school-weset](https://gi
 | # | Project | What it is | Tech |
 |---|---|---|---|
 | 11 | [Express API on Railway](11-express-api-railway) | My first Express API, deployed to Railway | Node.js, Express |
-| 12 | [ABC (All-Blog-Center)](12-abc-blog) | A blog with sign-up, log-in and posts: React front end + Express back end | React, Express, PostgreSQL |
-| 13 | [KitchenBase API](13-kitchenbase-api) | REST API for recipes, users and categories | Express, PostgreSQL |
-| 14 | [HiBro API](14-hibro-api) | Social media API: accounts, friend requests, public and friends-only posts | Express, PostgreSQL, Supabase Auth |
-| 15 | [Parkulator](15-parkulator) | Parking fee calculator with unit tests and a GitHub Actions CI workflow | React, Vitest, GitHub Actions |
-| 16 | [Runora](16-runora) | Running social app: sign-up, profile, feed and friends | React, Supabase, Vitest |
-| 17 | [Class Schedule (refactoring)](17-class-schedule-refactor) | Refactoring practice on a class schedule app, one behaviour-preserving change at a time | React, Express, PostgreSQL, Vitest |
+| 12 | [Post API](12-post-api) | CRUD API for posts on a PostgreSQL database | Node.js, Express, PostgreSQL |
+| 13 | [ABC (All-Blog-Center)](13-abc-blog) | A blog with sign-up, log-in and posts: React front end + Express back end | React, Express, PostgreSQL |
+| 14 | [KitchenBase / ChefLumi](14-kitchenbase) | Recipe website: REST API for recipes, users and categories + React front end with pagination | React, Express, PostgreSQL |
+| 15 | [HiBro](15-hibro) | Social media app: accounts, friend requests, public and friends-only posts (API + React front end) | React, Express, PostgreSQL, Supabase Auth |
+| 16 | [Lost & Found-ation](16-lost-and-found) | Campus lost-and-found board with search, item count and a hide-claimed filter, built with feature branches and pull requests | React, Vite, Git branching |
+| 17 | [Parkulator](17-parkulator) | Parking fee calculator with unit tests and a GitHub Actions CI workflow | React, Vitest, GitHub Actions |
+| 18 | [Runora](18-runora) | Running social app: sign-up, profile, feed and friends | React, Supabase, Vitest |
+| 19 | [Class Schedule (refactoring)](19-class-schedule-refactor) | Refactoring practice on a class schedule app, one behaviour-preserving change at a time | React, Express, PostgreSQL, Vitest |
+| 20 | [Rate My Stall](20-ratemystall) | Food stall rating app with a scrapbook theme, showing each stall's average rating | React, Vite, Vitest |
 
 ## Running a project
 
@@ -46,4 +49,4 @@ npm install
 npm run dev
 ```
 
-Projects 15 and 16 had GitHub Actions workflows in their own repositories; inside this collection those workflows are kept for reference but do not run, because GitHub only runs workflows from the root `.github` folder.
+Projects 17 and 18 had GitHub Actions workflows in their own repositories; inside this collection those workflows are kept for reference but do not run, because GitHub only runs workflows from the root `.github` folder.
